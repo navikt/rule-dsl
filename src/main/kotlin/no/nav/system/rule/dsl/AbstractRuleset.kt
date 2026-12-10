@@ -253,7 +253,7 @@ abstract class AbstractRuleset<T : Any> : AbstractResourceAccessor() {
     }
 
     /**
-     * Function that validates the existance of given a [ruleName].
+     * Function that validates the existence of given a [ruleName].
      */
     private fun validateRuleExistance(ruleName: String) = findRulesByNameStartsWith(ruleName)
 
